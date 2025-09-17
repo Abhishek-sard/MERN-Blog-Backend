@@ -16,3 +16,11 @@
 - POST /api/:postId/comments (auth)
 - DELETE /api/comments/:id (auth & owner/admin)
 - GET /api/users/profile (auth)
+
+
+
+npm install express mongoose bcryptjs jsonwebtoken dotenv cors
+npm install nodemon --save-dev
+
+
+
